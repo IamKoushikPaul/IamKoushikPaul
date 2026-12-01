@@ -63,6 +63,18 @@ A web-based platform where students can share regrets anonymously, exchange advi
 
 </td>
 <td width="50%">
+### 🚗 Vehicle Management System
+
+A console-based vehicle management application built with C to manage vehicle information and records efficiently.
+
+**Tech:** C • File Handling
+
+🔗 [View Project](https://github.com/IamKoushikPaul/VahicleManagementSystem)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
 
 </td>
 </tr>
