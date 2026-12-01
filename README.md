@@ -1,4 +1,5 @@
-<h1 align="center">Hi 👋, I'm Koushik Paul</h1>
+# Hi 👋, I'm Koushik Paul
+
 <h3 align="center">💻 Passionate Developer | 🌱 Lifelong Learner | 🚀 Building Cool Stuff</h3>
 
 <p align="center">
@@ -8,9 +9,10 @@
 ---
 
 ### 👨‍💻 About Me
+
 - 🌱 I’m currently learning **C / C++ / Git / GitHub / Java / PHP / CSS / HTML / Javascript / Python**
 - 💬 Ask me about **programming, problem solving, and open-source**
-- 📫 Reach me at **[koushik2005paul@gmail.com]**
+- 📫 Reach me at **[koushik2005paul@gmail.com](mailto:koushik2005paul@gmail.com)**
 - ⚡ Fun fact: I believe debugging is just detective work 🕵️‍♂️
 
 ---
@@ -63,6 +65,7 @@ A web-based platform where students can share regrets anonymously, exchange advi
 
 </td>
 <td width="50%">
+
 ### 🚗 Vehicle Management System
 
 A console-based vehicle management application built with C to manage vehicle information and records efficiently.
@@ -73,23 +76,17 @@ A console-based vehicle management application built with C to manage vehicle in
 
 </td>
 </tr>
-<tr>
-<td width="50%">
-
-</td>
-</tr>
 </table>
+
+---
+
 ## 📊 GitHub Stats
 
-
-
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=KoushikPaul&theme=tokyonight&hide_border=true&date_format=j%20M%5B%2C%20Y%5D" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=KoushikPaul&theme=tokyonight&hide_border=true&date_format=j%20M%5B%2C%20Y%5D" alt="GitHub Streak" />
 </p>
 
-
-
-
+---
 
 ### 🌐 Connect with Me
 
@@ -97,15 +94,12 @@ A console-based vehicle management application built with C to manage vehicle in
   <a href="https://www.linkedin.com/in/imkoushikpaul2005/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
-
   <a href="mailto:koushik2005paul@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
-
- <a href="https://www.facebook.com/imkoushikpaul" target="_blank">
+  <a href="https://www.facebook.com/imkoushikpaul" target="_blank">
     <img src="https://cdn.simpleicons.org/facebook/1877F2" width="48" height="48" />
   </a>
-
   <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram" />
   </a>
@@ -113,8 +107,8 @@ A console-based vehicle management application built with C to manage vehicle in
 
 ---
 
-⭐ **_Thanks for visiting my profile!_**  
+⭐ **_Thanks for visiting my profile!_**
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=KoushikPaul&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views" />
 </p>
-
